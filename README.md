@@ -1,0 +1,8 @@
+# Mein Lerntagebuch
+
+Sieben Tage Lerntagebuch aus dem Vibe-Coding-Bootcamp (Exercise M2.3.1 – Git & GitHub).
+Jeder Tag hat eine eigene Datei: Was habe ich gelernt? Welches Problem hatte ich? Wie habe ich es gelöst?
+
+| Tag | Datum | Thema |
+|---|---|---|
+| [Tag 1](tag1.md) | 11.12.2026 | Git-Session mit Hans, Push mit Token |
