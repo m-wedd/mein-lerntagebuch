@@ -6,3 +6,4 @@ Jeder Tag hat eine eigene Datei: Was habe ich gelernt? Welches Problem hatte ich
 | Tag | Datum | Thema |
 |---|---|---|
 | [Tag 1](tag1.md) | 11.12.2026 | Git-Session mit Hans, Push mit Token |
+| [Tag 2](tag2.md) | 13.12.2026 | Fragebogen |
